@@ -1,0 +1,7 @@
+Carrier,Carrier_Type,Contract_Start,Review_Cycle
+OTR Carrier 1,OTR,2026-01-01,Quarterly
+OTR Carrier 2,OTR,2026-01-01,Quarterly
+OTR Carrier 3,OTR,2026-01-01,Quarterly
+OTR Carrier 4,OTR,2026-01-01,Quarterly
+OTR Carrier 5,OTR,2026-01-01,Quarterly
+Dedicated Carrier,Dedicated,2026-01-01,Monthly

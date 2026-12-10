@@ -1,0 +1,11 @@
+Lane,Origin,Destination,Miles,Market_Rate
+Orlando SC > Tampa,Orlando SC,Tampa,85.0,520.0
+Orlando SC > Jacksonville,Orlando SC,Jacksonville,140.0,690.0
+Orlando SC > Miami,Orlando SC,Miami,235.0,980.0
+Orlando SC > Lakeland,Orlando SC,Lakeland,60.0,450.0
+Orlando SC > Atlanta,Orlando SC,Atlanta,440.0,1650.0
+Tampa > Orlando SC,Tampa,Orlando SC,85.0,520.0
+Jacksonville > Orlando SC,Jacksonville,Orlando SC,140.0,690.0
+Miami > Orlando SC,Miami,Orlando SC,235.0,980.0
+Lakeland > Orlando SC,Lakeland,Orlando SC,60.0,450.0
+Atlanta > Orlando SC,Atlanta,Orlando SC,440.0,1650.0

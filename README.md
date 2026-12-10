@@ -2,6 +2,8 @@
 
 **Sample data, learning project.** All carriers, lanes, rates and results are fictional.
 
+![Lane cost above market](reports/lane_cost_vs_market.png)
+
 ## The question
 Where is a pallet service center overpaying for freight, which carriers deliver and collect on time and in full, and how much could be saved in a year?
 
@@ -36,6 +38,8 @@ Where is a pallet service center overpaying for freight, which carriers deliver 
 
 The percentages are assumptions you can change on the Savings_Plan tab or at the top of `run_analysis.py`.
 
+![Carrier scorecard](reports/carrier_scorecard.png)
+
 ## How I'd use this at work
 - Rebid the most overpriced lanes first, starting with Atlanta.
 - Give more volume to carriers that meet DIFOT and CIFOT targets, and review the rest monthly.
@@ -55,6 +59,7 @@ Empty Mile % = DIVIDE(SUM(Loads[Empty_Miles]), SUM(Loads[Miles]) + SUM(Loads[Emp
 ```bash
 pip install -r requirements.txt
 python run_analysis.py
+python make_charts.py   # redraws the charts
 pytest
 ```
 

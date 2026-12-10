@@ -60,3 +60,6 @@ pytest
 
 ## Tools
 Excel, Power BI, SQL (SQLite), Python (pandas, pytest)
+
+## Copyright
+© 2026 Melanie Rivera. All rights reserved. Shared as a portfolio for viewing. Please don't copy, reuse or redistribute this work without permission.
